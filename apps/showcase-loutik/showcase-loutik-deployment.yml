@@ -25,7 +25,7 @@ spec:
       dnsPolicy: ClusterFirst
       containers:
         - name: showcase-loutik
-          image: "ghcr.io/loutik/website-showcase:1.0.0"
+          image: "ghcr.io/loutik/website-showcase:2.0.0"
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false
